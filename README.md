@@ -26,7 +26,7 @@ Numbers that share their last 9 digits (`+33612345678` and `0612345678`) are tre
 
 If you need the texts for a court, HR or landlord file, the same page can make a numbered exhibit: cover sheet, a number on each message, visible gaps, and the SHA-256 of the backup file and of each photo. That costs €9 once. It is not a certification of authenticity. Ask your lawyer what format they need.
 
-See also: [whatsapp-chat-to-pdf](https://github.com/martincrescenzo-dotcom/whatsapp-chat-to-pdf), [telegram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/telegram-chat-to-pdf), [discord-chat-to-pdf](https://github.com/martincrescenzo-dotcom/discord-chat-to-pdf).
+See also: [instagram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/instagram-chat-to-pdf) (Instagram and Messenger), [whatsapp-chat-to-pdf](https://github.com/martincrescenzo-dotcom/whatsapp-chat-to-pdf), [telegram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/telegram-chat-to-pdf), [discord-chat-to-pdf](https://github.com/martincrescenzo-dotcom/discord-chat-to-pdf).
 
 Not affiliated with SyncTech, the maker of SMS Backup & Restore. I maintain both this script and ChatExhibit.
 
